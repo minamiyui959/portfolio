@@ -21,7 +21,7 @@ Next.jsとSupabaseを用いた事務業務引き継ぎアプリです。
 
 -[要件定義・基本設計・詳細設計の一覧_Googleスプレッドシート](https://docs.google.com/spreadsheets/d/1vRKoKrAcxf1QpRwYa4J9Jx8krBftEiZI_xIRUOdiAFU/edit?gid=983827669#gid=983827669)
 
-詳細設計時のワイヤーフレーム、ER図、ワークフロー図の画像はdocsディレクトリに格納しています。（こちらからアクセス）
+詳細設計時のワイヤーフレーム、ER図、ワークフロー図の画像はdocsディレクトリに格納しています。[（こちらからアクセス)](https://github.com/minamiyui959/portfolio/tree/5040329bfe021b89d056b72d87e72943dc1d903d/docs)
 
 # 機能一覧
 
@@ -33,3 +33,15 @@ Next.jsとSupabaseを用いた事務業務引き継ぎアプリです。
 # テスト・修正の設計及び実施書
 # アプリの改善案
 # 備考  
+
+-活用した生成AIとその用途
+
+- ChatGPT：要件定義、設計、各種リサーチ
+- v0：アプリのモック作成
+- GitHub Copilot Chat：ローカル環境でのコードの修正相談
+
+-リファクタリングの規則
+
+- 2つ以上のファイルで使う、行数が10以上のUIコンポーネントはcomponentsフォルダに移行
+- 2つ以上のファイルで使う、行数が10以上の関数はlibフォルダに移行
+- 変数名で2つ以上の単語が入る場合は、「isPublished」のように二つ目以降の単語の頭を大文字とする
