@@ -1,5 +1,8 @@
 # アプリ概要
+Next.jsとSupabaseを用いた事務業務引き継ぎアプリです。
+
 # サイトイメージ
+
 # サイトURL
 
 [- https://github.com/minamiyui959/portfolio/tree/main](https://handoverapp-opal.vercel.app/dashboard)
